@@ -1,0 +1,13 @@
+{
+  "name": "muell-app",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm run start --workspace=mobile",
+    "admin": "npm run dev --workspace=admin",
+    "ai-api": "cd services/ai-api && uvicorn main:app --reload --host 0.0.0.0 --port 8000"
+  }
+}

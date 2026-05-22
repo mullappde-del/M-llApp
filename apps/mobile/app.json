@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "MüllApp",
+    "slug": "muell-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "muellapp",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.muellapp.mobile"
+    },
+    "android": {
+      "package": "de.muellapp.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B5E20",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MüllApp braucht die Kamera nur für Müll-Fotos, nicht für Personen."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
